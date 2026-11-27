@@ -4,6 +4,10 @@ Live at **https://feefifo.fund**
 
 *Where did your tax dollars go?* Type a zip code on the map, then see a collage of what the federal government, your state, and your city spent money on.
 
+Built for the SVSD design challenge by Taliyah Harvey (design and development) and [Christine Lai](https://www.linkedin.com/in/chrstnlai/) (video and mood board). It's made for teens and young adults getting their first paychecks: every number is shown out of $100, and a Footprint page shows how to act on it, from finding your representatives to free tax help.
+
+**[Read the process](https://taliyahharvey.com/work/fee-fi-fo-fund.html)** · **[Watch the video](https://youtu.be/RaYq0kSAdkA)**
+
 Plain HTML, CSS, and JavaScript. No build step, nothing to install.
 
 ## How it works
