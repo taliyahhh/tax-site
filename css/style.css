@@ -722,6 +722,36 @@ body:not(.on-results) .site-foot { display: none; }
   filter: url(#hand);
 }
 .map-sources:hover { background: var(--hot); }
+
+/* SVSD honorable mention: a black-and-yellow sticker slapped on the top corner of the map */
+.award {
+  position: absolute;
+  z-index: 3;
+  top: max(16px, env(safe-area-inset-top, 0px));
+  right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  padding: 8px 14px 7px;
+  background: var(--ink);
+  color: var(--hot);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--hot), 4px 4px 0 2px var(--ink);
+  text-decoration: none;
+  rotate: 3deg;
+  filter: url(#hand);
+  animation: popIn .5s cubic-bezier(.3,1.4,.5,1) 2.4s both;
+  transition: transform .2s cubic-bezier(.3,1.4,.5,1);
+}
+.award:hover { transform: translate(-2px, -2px) rotate(-2deg); }
+.award-top { font: 400 19px var(--hand); white-space: nowrap; }
+.award-sub { font: 700 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--paper); white-space: nowrap; }
+/* phones: a smaller two-line sticker so it fits beside the logo */
+@media (max-width: 520px) {
+  .award { top: 12px; right: 10px; padding: 5px 8px 4px; rotate: 4deg; }
+  .award-top { font-size: 14px; line-height: 1.05; white-space: normal; text-align: center; max-width: 6.5em; }
+  .award-sub { font-size: 8px; }
+}
 .site-foot a { color: inherit; font-weight: 700; }
 
 .map { touch-action: none; cursor: grab; }
